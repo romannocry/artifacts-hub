@@ -1,0 +1,19 @@
+export type ArtifactStatus = 'Current' | 'Draft' | 'Archived'
+export type Artifact = {
+  id: string; title: string; description: string; category: string; type: string;
+  team: string; owner: string; status: ArtifactStatus; reviewDate: string;
+  rating: number; createdBy: string; created: string; updated: string;
+  usage: number; tags: string[]; url?: string
+}
+
+export const artifacts: Artifact[] = [
+  { id:'sales-performance', title:'Sales Performance Dashboard', description:'Revenue, client activity and sales contribution across teams.', category:'Data & Analytics', type:'Dashboard', team:'Sales', owner:'John Smith', status:'Current', reviewDate:'2027-03-12', rating:4.8, createdBy:'Jane Doe', created:'2026-09-12', updated:'2026-12-19', usage:984, tags:['revenue','clients','performance','sales'] },
+  { id:'market-data', title:'Market Data Hub', description:'Explore market data sources, vendor usage, entitlements and costs.', category:'Technology', type:'Data Tool', team:'Technology', owner:'Marie Laurent', status:'Current', reviewDate:'2027-02-05', rating:4.9, createdBy:'Alex Chen', created:'2026-08-20', updated:'2026-12-21', usage:812, tags:['market data','vendors','cost','inventory'] },
+  { id:'onboarding', title:'Client Onboarding Tracker', description:'Track onboarding progress, blockers, handoffs and ownership.', category:'Operations', type:'Workflow', team:'Operations', owner:'Sarah Martin', status:'Current', reviewDate:'2027-02-15', rating:4.6, createdBy:'Sarah Martin', created:'2026-10-04', updated:'2026-12-17', usage:734, tags:['client','KYC','onboarding','pipeline'] },
+  { id:'risk-monitor', title:'Risk Exposure Monitor', description:'Portfolio exposure, risk indicators and daily monitoring views.', category:'Risk', type:'Dashboard', team:'Risk', owner:'David Lee', status:'Current', reviewDate:'2027-04-01', rating:4.7, createdBy:'David Lee', created:'2026-11-18', updated:'2026-12-20', usage:691, tags:['risk','exposure','portfolio','monitor'] },
+  { id:'client-targeting', title:'Client Targeting Tool', description:'Identify target clients using activity, coverage and business potential.', category:'Data & Analytics', type:'Data Tool', team:'Sales', owner:'Sarah Martin', status:'Current', reviewDate:'2027-03-20', rating:4.5, createdBy:'You', created:'2026-11-01', updated:'2026-12-14', usage:520, tags:['CRM','clients','targeting','sales'] },
+  { id:'trading-analytics', title:'Trading Analytics', description:'Execution quality, trading activity and desk-level analysis.', category:'Trading', type:'Dashboard', team:'Trading', owner:'Alex Chen', status:'Draft', reviewDate:'2027-01-15', rating:0, createdBy:'You', created:'2026-12-10', updated:'2026-12-23', usage:83, tags:['execution','trading','analytics'] },
+  { id:'sales-report', title:'Legacy Sales Report', description:'Historical sales reporting application and archived metrics.', category:'Data & Analytics', type:'Report', team:'Sales', owner:'John Smith', status:'Archived', reviewDate:'2026-06-01', rating:3.9, createdBy:'Jane Doe', created:'2025-03-10', updated:'2026-05-01', usage:120, tags:['sales','report','historical'] },
+  { id:'fee-forecast', title:'Fee Revenue Forecast', description:'Forecast fee revenue and compare actuals against expected run rates.', category:'Data & Analytics', type:'Data Tool', team:'Sales', owner:'You', status:'Current', reviewDate:'2027-03-30', rating:4.4, createdBy:'You', created:'2026-10-22', updated:'2026-12-18', usage:302, tags:['fees','forecast','revenue'] },
+  { id:'capacity-planner', title:'Technology Capacity Planner', description:'Team capacity, demand and delivery planning in one view.', category:'Technology', type:'Tool', team:'Technology', owner:'Marie Laurent', status:'Draft', reviewDate:'2027-01-31', rating:0, createdBy:'Marie Laurent', created:'2026-12-15', updated:'2026-12-22', usage:41, tags:['capacity','planning','resources'] },
+]
